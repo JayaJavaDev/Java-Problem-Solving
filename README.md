@@ -1,4 +1,4 @@
-# 🎓 Java Student Grading System
+#  Java Student Grading System
 
 A simple Java-based Student Grading System that calculates student grades, determines Pass/Fail status, and displays remarks based on marks.
 
